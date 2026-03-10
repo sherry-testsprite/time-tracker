@@ -20,7 +20,6 @@ npm run dev
 3. Abra o endereço exibido no terminal (geralmente `http://localhost:5173`).
 
 ## Estrutura principal
-
 ```
 src/
   app/           # bootstrap do React
