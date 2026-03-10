@@ -7,7 +7,6 @@ Projeto de acompanhamento de tempo para tarefas e projetos, com foco em registro
 ### Desenvolvimento
 
 1. Instale as dependências:
-
 ```
 npm install
 ```
@@ -21,7 +20,6 @@ npm run dev
 3. Abra o endereço exibido no terminal (geralmente `http://localhost:5173`).
 
 ## Estrutura principal
-
 ```
 src/
   app/           # bootstrap do React
