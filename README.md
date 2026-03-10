@@ -7,7 +7,6 @@ Projeto de acompanhamento de tempo para tarefas e projetos, com foco em registro
 ### Desenvolvimento
 
 1. Instale as dependências:
-
 ```
 npm install
 ```
